@@ -1,0 +1,112 @@
+[
+    {   "id":1,
+        "name":"Ayush Gupta",
+        "image":"../Images/3rdYear/Ayush.jpg",
+        "position":"Deputy Co-ordinator",
+        "batch":"IT, Batch 2021-25",
+        "linkdin":"https://www.linkedin.com/in/ayush-gupta-5a8058227/",
+        "github":"https://github.com/dev-32",
+        "coding":"https://www.codechef.com/users/ayush_it32"
+    },
+
+    {  "id":2,
+       "name":"Piyush Sahu",
+       "image":"../Images/3rdYear/Piyush.jpg",
+       "position":"Flutter Lead",
+       "batch":"IT, Batch 2021-25",
+       "linkdin":"https://www.linkedin.com/in/harsh-sahu-546382227",
+       "github":"https://github.com/piyushsahu436",
+       "coding":" https://auth.geeksforgeeks.org/user/piyushsv96l/practice"
+},
+  
+
+    {   "id":3,
+        "name":"Shalini Tiwari",
+        "image":"../Images/3rdYear/shalini.jpg",
+        "position":"Website Manager",
+        "batch":"IT, Batch 2021-25",
+        "linkdin":"https://www.linkedin.com/in/shalini-tiwari-b69440223",
+        "github":"https://github.com/Shalini020",
+        "coding":"https://www.codechef.com/users/shalinit11"
+},
+
+
+{        "id":4,
+         "name":"Esha Rao",
+         "image":"../Images/3rdYear/Esha.jpg",
+         "position":"Website Manager",
+         "batch":"IT, Batch 2021-25",
+         "linkdin":"https://www.linkedin.com/in/esha-rao-979bba225",
+         "github":"https://github.com/Esharao",
+         "coding":"https://www.hackerrank.com/esharao224"
+},
+
+{        "id":5,
+         "name":"Ashish Yadav",
+         "image":"../Images/3rdYear/AshishYadav.jpg",
+         "position":"CP Lead(C/C++)",
+         "batch":"IT, Batch 2021-25",
+         "linkdin":"https://www.linkedin.com/in/ashish-yadav-002a49227",
+         "github":"https://github.com/ashish-1312",
+         "coding":"https://auth.geeksforgeeks.org/user/ashish733n/"
+},
+
+
+
+
+{      "id":6,
+       "name":"Jigyasa Kumari",
+       "image":"../Images/3rdYear/Jigyasa.jpg",
+       "position":"Graphic Designer Lead",
+       "batch":"IT, Batch 2021-25",
+       "linkdin":"https://www.linkedin.com/in/jigyasa-jigyasa-954287227",
+       "github":"https://github.com/jig-yasa",
+       "coding":"https://auth.geeksforgeeks.org/user/jigyasa0786/practice/"
+
+},
+{    "id":7,
+     "name":"Himanshu Sahu",
+     "image":"../Images/3rdYear/Himanshu.jpg",
+     "position":" Social Media & Marketing  Lead",
+     "batch":"IT, Batch 2021-25",
+     "linkdin":"https://www.linkedin.com/in/ayush-gupta-5a8058227/",
+     "github":"https://github.com/dev-32",
+     "coding":"https://www.codechef.com/users/ayush_it32"
+},
+
+{    "id":8,
+     "name":"Manish Rajpoot",
+     "image":"../Images/3rdYear/manish.jpg",
+     "position":"Machine Learning Lead",
+     "batch":"IT, Batch 2021-25",
+     "linkdin":"https://www.linkedin.com/in/manish-rajpoot-1b562b227/",
+     "github":"https://github.com/manishrajpoot07",
+     "coding":"https://auth.geeksforgeeks.org/user/manishrajpoot071/practice"
+}, 
+
+
+{       "id":9,
+        "name":"Ashish Kumar",
+        "image":"../Images/3rdYear/Ashishkumar.jpg",
+        "position":"Web Developer Lead",
+        "batch":"IT, Batch 2021-25",
+        "linkdin":"https://www.linkedin.com/in/ashish-gautam-7511091b3",
+        "github":"https://github.com/ashish02003",
+        "coding":"https://www.hackerrank.com/ashishga2003?hr_r=1"
+
+},
+
+{    "id":10,
+     "name":"Neel Prajapati",
+     "image":"../Images/3rdYear/Neel.jpg",
+     "position":"Android  Lead",
+     "batch":"IT, Batch 2021-25",
+     "linkdin":"https://www.linkedin.com/in/manish-rajpoot-1b562b227/",
+     "github":"https://github.com/manishrajpoot07",
+     "coding":"https://auth.geeksforgeeks.org/user/manishrajpoot071/practice"
+}
+
+
+
+
+]

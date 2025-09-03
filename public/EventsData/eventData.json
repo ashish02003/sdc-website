@@ -1,0 +1,68 @@
+[
+    {
+        "id":1,
+        "Eventname":"Workshop on HTML & CSS",
+        "description":"SDC organized a Workshop on HTML and CSS, designed to help you master the fundamentals of building websites. This workshop was held over the course of 5 days, and cover everything from basic HTML tags to advanced CSS styling techniques.",
+        "image":"../Images/Event_img/htmlCSS2023.jpg"
+    },
+
+    {
+        "id":2,
+        "Eventname":"CODE-A-THON",
+        "description":"𝐄𝐚𝐜𝐡 𝐃𝐚𝐲 𝐓𝐚𝐬𝐤 : Students have to choose questions by yourself and give their optimize solution on the same day.𝐅𝐨𝐫 𝐭𝐡𝐞 𝐟𝐢𝐫𝐬𝐭 𝟏𝟎 𝐝𝐚𝐲𝐬 : You have to solve 2 questions and paste the link (Use google drive of college id and share link of both questions) in the given form.𝐅𝐨𝐫 𝐭𝐡𝐞 𝐍𝐞𝐱𝐭 𝟓 𝐝𝐚𝐲𝐬 :You have to solve 3 questions and paste the link in the given form. In the Grand coding contest 5 questions will come and 3 will be from the question you all solved. And 2 will be our end.",
+        "image":"../Images/Event_img/code_a_thon.jpg"
+    },
+
+    {
+        "id":3,
+        "Eventname":" Session on Android",
+        "description":" SDC successfully conducted another 6 days workshop on Android Development This Workship was conducted by Pre-final year SDC Members for 1st year and 2nd year students",
+        "image":"../Images/Event_img/android1.png"
+    },
+
+    {
+        "id":4,
+        "Eventname":"  Hacktech",
+        "description":"Student Developer Club [S.D.C] a technical society of Rajkiya Engineering College, Banda in association with INCUBATION CENTER REC BANDA organized a “Innovation Round” on December 12, 2022 & “Hackathon ‘22” on December 16, 2022.Both the round were for Students of Rajkiya Engineering College Banda.",
+        "image":"../Images/Hacktech/HackTech22.jpg"
+    },
+
+    {
+        "id":5,
+        "Eventname":"Session on Machine Learning and Data Science",
+        "description":"It had been conducted by Asia's Youngest Data Scientist Master. Siddharth Pilli (Data Scientist at Infinity Learn and Research Engineer at IIIT Hyderabad).",
+        "image":"../Images/Event_img/ml_siddhart.png"
+    },
+
+    {
+        "id":6,
+        "Eventname":" Workshop on HTML and CSS",
+        "description":"SDC had organized many workshops & bootcamps to enhace the technical knowledge of students from the internship & placement point of view.",
+        "image":"../Images/Event_img/html_css_.png"
+    },
+     
+
+    {
+        "id":7,
+        "Eventname":" Workshop on JavaScript & ES6",
+        "description":"SDC is thrilled to announce that we successfully conducted another 6 days workshop on JavaScript & ES6 This Workship is conducted by Pre-final year SDC Members for 1st year and 2nd year students.",
+        "image":"../Images/Event_img/js_img.png"
+    },
+
+
+    {
+        "id":8,
+        "Eventname":"Bootcamp on C programming",
+        "description":"Student Developer Club ( SDC ) a technical society of REC Banda is organized 6 days Bootcamp on C programming. This Workship is conducted by Pre-final year SDC Members for 1st year and 2nd year students",
+        "image":"../Images/Event_img/c_img.png"
+    },
+
+
+    {
+        "id":9,
+        "Eventname":"How to start coding from scratch",
+        "description":"SDC had organized a session on How to Start Competitive Coding from Scratch. This Workship is conducted by Pre-final year SDC Members for 1st year and 2nd year students",
+        "image":"../Images/Event_img/orientation_img.png"
+    }
+
+]

@@ -1,0 +1,65 @@
+[
+    {
+    "id":1,
+    "EventName":"Hackfest'23",
+    "description":"Student Developer Club [S.D.C] a technical society of Rajkiya Engineering College, Banda and IOTverse association with INCUBATION CENTER REC BANDA is proposing to organize a HackFest. This is only for the Students of Rajkiya Engineering College Banda.",
+    "phases":"Hackfest is divided into three Phases :",
+    "firstPhase":"1. Idea Pitching :",
+    "firstPhaseContent":" Idea Pitching (Round 1 of Hackathon & IoT Innovation Challenge: Innovate, Simulate, Solve) – 26th Dec 2023.",
+    "secondPhase":"2.Codeathon :",
+
+    "secondPhaseContent":"Codeathon will be in two round i.e Round1 & Round2, which be held on 27th Dec 2023.",
+    "thirdPhase":"3. Final Round : ",
+    "thirdPhaseContent":"Final Round (Hackathon & IoT Innovation Challenge: Innovate, Simulate, Solve) – 29th Dec 2023.",
+    "Register":"Last Date to Register: ",
+    "registerDate":"25 Dec, 2023",
+    "ideaPitchs":"Idea Pitching: ",
+    "ideaPitchsDate":"27 Dec, 2023",
+    "finalRound":"Final Round: ",
+    "finalRoundDate":"29 Dec, 2023",
+    "GuideLineBtn":"GuideLines",
+    "RegisterBtn":"Register",
+    "TeamsBtn":"Teams",
+    "SubmitIdeaBtn":"Submit Idea",
+    "Image":"../Images/Hacktech/hackfest23Poster.jpeg"
+    },
+
+
+    {
+        "id":2,
+        "EventName":"Hacktech 2022",
+        "description":"Student Developer Club [S.D.C] a technical society of Rajkiya Engineering College, Banda in association with INCUBATION CENTER REC BANDA is proposing to organize a “Innovation Round” on December 12, 2022 & “Hackathon ‘22” on December 16, 2022.Both the round are for Students of Rajkiya Engineering College Banda.",
+        "phases":"Hacktech is divided into two Phase :",
+        "firstPhase":"1. Innovation Round :",
+        "firstPhaseContent":" In this students have to submit the idea in which they want to work . Ideas are welcomed from any domain i.e. it is OPEN ENDED. Last date to submit Idea is 10 Dec ,2022. The shortlisted top teams will get a chance to develop solution at college campus.",
+        "secondPhase":"2. Hacktech '22 :",
+    
+        "secondPhaseContent":" It's a non-stop product development competition, where students have to develop the working model of their proposed model. The shortlisted top teams will now develop solution at college campus.",
+        "GuideLineBtn":"GuideLines",
+        "RegisterBtn":"Register",
+        "TeamsBtn":"Teams",
+        "SubmitIdeaBtn":"Submit Idea",
+       
+        "Image":"../Images/Hacktech/HackTech22.jpg"
+       
+        },
+    
+        {
+            "id":3,
+            "EventName":" Hacktech 2019" ,
+            "description":"It's a non-stop product development competition, where problem statements are posed to technology students for innovative solutions. Participants have to provide solutions for these problems statements. The shortlisted top teams will get a chance to develop solution in 24 hours at college campus.",
+            "Register":"Date :  ",
+            "registerDate":" 06-07 Sept, 2019",
+
+            "GuideLineBtn":"GuideLines",
+            "RegisterBtn":"Register",
+            "TeamsBtn":"Teams",
+            "SubmitIdeaBtn":"Submit Idea",
+          
+            "Image":"../Images/Hacktech/hacktech19.jpg"
+         
+            }
+        
+                
+    
+]

@@ -1,0 +1,59 @@
+
+
+[
+
+    {   "id":1,
+        "name":"Abhinay Yadav",
+        "image":"../../Images/Batch2019-23/abhinay.jpg",
+        "position":"Founder",
+        "batch":"IT, Batch 2019-23",
+        "linkdin":"https://www.linkedin.com/in/abhinay01/",
+        "github":"https://github.com/dev-32",
+        "coding":"https://www.codechef.com/users/ayush_it32"
+    },
+
+    
+    {   "id":2,
+        "name":"Abhinav",
+        "image":"../../Images/Batch2019-23/abhinav.jpg",
+        "position":"Associate Founder",
+        "batch":"IT, Batch 2019-23",
+        "linkdin":"https://www.linkedin.com/in/abhinavrajat/",
+        "github":"https://github.com/abhinav1229",
+        "coding":"https://leetcode.com/Abhinav1229/"
+    },
+
+
+
+    {   "id":3,
+        "name":"Shikha Pandey",
+        "image":"../../Images/Batch2019-23/Shikha.jpg",
+        "position":"",
+        "batch":"IT, Batch 2019-23",
+        "linkdin":"",
+        "github":"",
+        "coding":""
+},
+
+
+    {    "id":4,
+         "name":"Shubham Gupta",
+         "image":"../../Images/Batch2019-23/Shubham.jpg",
+         "position":"",
+         "batch":"IT, Batch 2019-23",
+         "linkdin":"",
+         "github":"",
+         "coding":""
+},
+
+
+{      "id":5,
+       "name":"Shivani Gupta",
+       "image":"../../Images/Batch2019-23/Shivani.jpg",
+       "position":"",
+       "batch":"IT, Batch 2019-23",
+       "linkdin":"",
+       "github":"",
+       "coding":""
+}
+]

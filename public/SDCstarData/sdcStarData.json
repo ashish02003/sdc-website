@@ -1,0 +1,23 @@
+[
+    {
+        "id":1,
+        "Eventname":"Hacktech 2022 Winner -",
+        "TeamName":"Team Rockers",
+        "images":"../Images/Hacktech/1stWinner.jpg"
+    },
+
+    {
+        "id":2,
+        "Eventname":" Hacktech 2022 Winner (Second Position ) -",
+        "TeamName":"Team The Boys",
+        "images":"../Images/Hacktech/2ndWinner.jpg"
+    },
+
+    {
+        "id":3,
+        "Eventname":"Hacktech 2022 Winner (Third Position) - ",
+        "TeamName":"Team Error",
+        "images":"../Images/Hacktech/3rdWinner.jpg"
+    }
+  
+]

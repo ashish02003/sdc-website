@@ -1,0 +1,124 @@
+[
+
+    {
+        "id":1,
+        "name":"Sneha Kumari",
+        "image":"../Images/FinalYear/sneha.jpg",
+        "position":"Co-ordinator",
+        "batch":"IT, Batch 2020-24",
+        "linkdin":"https://www.linkedin.com/in/sneha-kumari-06a36b201/",
+        "github":"https://github.com/Sneha987pbc",
+        "coding":"https://leetcode.com/Sneha_987/"
+    },
+
+    {
+        "id":2,
+        "name":"Vivek Kumar Yadav",
+        "image":"../Images/FinalYear/vivek.jpg",
+        "position":"Website Manager",
+        "batch":"IT, Batch 2020-24",
+        "linkdin":"https://www.linkedin.com/in/vivek-kumar-yadav-70651320b",
+        "github":"https://github.com/vivekyadav20364",
+        "coding":"https://auth.geeksforgeeks.org/user/vivekmgs27/practice"
+    },
+
+
+    {
+        "id":3,
+        "name":"Sangam Prajapati",
+        "image":"../Images/FinalYear/sangam.jpg",
+        "position":"Website Manager",
+        "batch":"IT, Batch 2020-24",
+        "linkdin":"https://www.linkedin.com/in/sangam-prajapati-284b091bb/",
+        "github":"https://github.com/SangamLara2002",
+        "coding":"https://leetcode.com/prajapatisangam91"
+    },
+
+
+    {
+        "id":4,
+        "name":" Shreya Shruti",
+        "image":"../Images/FinalYear/shreya.jpg",
+        "position":"Graphic Designer",
+        "batch":"IT, Batch 2020-24",
+        "linkdin":"https://www.linkedin.com/in/shreya-shruti-8809901b9/",
+        "github":"https://github.com/ShreyaShruti2107",
+        "coding":"https://leetcode.com/sshruti2107/"
+    },
+
+
+    {
+        "id":5,
+        "name":"Akanksha Pal",
+        "image":"../Images/FinalYear/akansha.jpg",
+        "position":"CP Lead(Java)",
+        "batch":"IT, Batch 2020-24",
+        "linkdin":"https://www.linkedin.com/in/akanksha-pal-0380a7227",
+        "github":"https://github.com/shiksha24",
+        "coding":"https://leetcode.com/aka_nksha_24/"
+    },
+
+    {
+        "id":6,
+        "name":"Warsha Kumari",
+        "image":"../Images/FinalYear/warsha.jpg",
+        "position":"Social Media & Marketing Lead",
+        "batch":"IT, Batch 2020-24",
+        "linkdin":"https://www.linkedin.com/in/warsha-kumari-gupta-70a11321a",
+        "github":"https://github.com/kumariwarsha",
+        "coding":"https://leetcode.com/Warsha_/"
+    },
+
+    
+    {
+        "id":7,
+        "name":"Manas Verma",
+        "image":"../Images/FinalYear/manas.jpg",
+        "position":"Data Science Lead",
+        "batch":"IT, Batch 2020-24",
+        "linkdin":"https://www.linkedin.com/in/manas-verma-0000ba227",
+        "github":"https://github.com/ManasVerma007",
+        "coding":"https://leetcode.com/GhostyRex10/"
+    },
+
+
+    {
+        "id":8,
+        "name":" Arpan Singh Bhadauria",
+        "image":"../Images/FinalYear/arpan.jpg",
+        "position":"CP Lead(C/C++)",
+        "batch":"IT, Batch 2020-24",
+        "linkdin":"https://www.linkedin.com/in/arpan-singh-bhadauria-271b55207",
+        "github":"https://github.com/Arpan62",
+        "coding":"https://leetcode.com/arpan_2002/"
+    },
+
+
+    {
+        "id":9,
+        "name":" Adarsh Singh",
+        "image":"../Images/FinalYear/adarsh.jpg",
+        "position":"Web Developer Lead",
+        "batch":"IT, Batch 2020-24",
+        "linkdin":"https://www.linkedin.com/in/adarsh-singh-4bb0a71ba",
+        "github":"https://github.com/adarsh2508singh",
+        "coding":"https://leetcode.com/adarsh_2508/"
+    },
+
+    {
+        "id":10,
+        "name":"Pratyush Pandey",
+        "image":"../Images/FinalYear/pratyush.jpg",
+        "position":"Android Lead",
+        "batch":"IT, Batch 2020-24",
+        "linkdin":"  https://www.linkedin.com/in/pratyush-pandey-549233211",
+        "github":"https://github.com/Pratyush3010",
+        "coding":"https://auth.geeksforgeeks.org/user/pratyushvishwanathpandey/"
+    }
+
+   
+
+
+
+
+]

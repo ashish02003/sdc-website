@@ -1,0 +1,64 @@
+[
+    {
+        "id":1,
+        "month":"January",
+        "day":"23 Sunday",
+        "topic":"Welcome to Code World(Coding Oriented)",
+        "content":"In this session,learn fundamentals of coding , how and where to start coding , etc will be covered with complete roadmap",
+        "time":"12:00 pm"   
+    },
+
+    {
+        "id":2,
+        "month":"January",
+        "day":"8 Tuesday",
+        "topic":"Learn HTML CSS and JS",
+        "content":"In this session,learn how to code and design website using HTML , CSS and JavaScript",
+        "time":"12:00 pm"   
+    },
+
+    {
+        "id":3,
+        "month":"February",
+        "day":"3 Monday",
+        "topic":"Introduction to C Programming Language",
+        "content":"In this session,learn C programming Language with implementation",
+        "time":"12:00 pm"  
+    },
+    {
+        "id":4,
+        "month":"March",
+        "day":"12 Tuesday",
+        "topic":"Introduction to C++ & STL",
+        "content":"In this session,learn C++ programming language and STL",
+        "time":"12:00 pm"  
+    },
+    {
+        "id":5,
+        "month":"May",
+        "day":"3 Sunday",
+        "topic":"Dynamic web with Javascript & ES6",
+        "content":"After learning basic of HTML & CSS.In this session,learn Dynamic web with Javascript & ES6",
+        "time":"11:00 am"  
+    },
+
+    {
+        "id":6,
+        "month":"June",
+        "day":"23 Sunday",
+        "topic":"Introduction to web development with HTML & CSS",
+        
+        "content":"In this session,learn how to code and design website using HTML & CSS",
+        "time":"1:00 pm"  
+    },
+
+    {
+        "id":7,
+        "month":"October",
+        "day":"23 Sunday",
+        "topic":"Play with Github Repo",
+        
+        "content":" In this session,learn how to use Github,uploading of projects on Github and many more about open sources",
+        "time":"12:00 pm"  
+    }
+]
